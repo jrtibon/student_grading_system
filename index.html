@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Grade Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Grade Management System</h1>
+
+<div class="topBar">
+
+<button class="enrollBtn" onclick="openModal()">+ Enroll Student</button>
+
+<input type="text" id="search" placeholder="Search student..." onkeyup="searchStudent()">
+
+</div>
+
+<!-- DASHBOARD -->
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Total Students</h3>
+<p id="totalStudents">0</p>
+</div>
+
+<div class="card">
+<h3>Average GPA</h3>
+<p id="avgGPA">0</p>
+</div>
+
+<div class="card">
+<h3>Passing Students</h3>
+<p id="passingStudents">0</p>
+</div>
+
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>#</th>
+<th>Name</th>
+<th>Section</th>
+<th>IAS</th>
+<th>SAM</th>
+<th>SIA2</th>
+<th>ITE3</th>
+<th>ITE4</th>
+<th>Capstone1</th>
+<th>GPA</th>
+<th>Remarks</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+</div>
+
+<!-- MODAL -->
+
+<div id="modal" class="modal">
+
+<div class="modalContent">
+
+<h2>Student Information</h2>
+
+<input id="name" placeholder="Student Name">
+<input id="section" placeholder="Section">
+
+<input id="ias" type="number" placeholder="Information Assurance & Security">
+<input id="sam" type="number" placeholder="System Administration & Maintenance">
+<input id="sia2" type="number" placeholder="System Integration & Architecture 2">
+<input id="ite3" type="number" placeholder="IT Elective 3">
+<input id="ite4" type="number" placeholder="IT Elective 4">
+<input id="capstone1" type="number" placeholder="Capstone 1">
+
+<div class="modalButtons">
+<button onclick="saveStudent()">Save</button>
+<button onclick="closeModal()">Cancel</button>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
